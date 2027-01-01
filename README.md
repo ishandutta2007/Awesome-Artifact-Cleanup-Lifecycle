@@ -63,117 +63,55 @@ The global artifact management, cloud object lifecycle, and container registry m
 
 ## Open-Source GitHub Projects
 
+- **[rclone (`rclone delete --min-age`)](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
+  Cross-cloud CLI and sync engine for age-filtered artifact pruning, retention cleanup, and archival synchronization across 70+ storage backends.
 
-
-- **[Harbor (Tag Retention & Garbage Collection)](https://github.com)**  
-
-  CNCF graduated open-source OCI registry featuring visual tag-retention rule builders (keep N most recent/pulled tags, regex filters), immutable tag protection, and online/offline blob garbage collection.
-
-
-
-- **[MinIO (ILM Lifecycle Management)](https://github.com)**  
-
+- **[MinIO (ILM Lifecycle Management)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object store supporting full Information Lifecycle Management (ILM) expiration, version pruning, and automated tiering to remote cold storage.
 
-
-
-- **[Regclient (`regctl`)](https://github.com)**  
-
-  Versatile open-source OCI registry CLI and Go library enabling declarative, policy-driven image cleanup, tag pruning, and manifest deletion across Docker Registry, Harbor, Zot, and GHCR.
-
-
-
-- **[CNCF Distribution (`registry garbage-collect`)](https://github.com)**  
-
-  Official open-source OCI Distribution reference registry featuring built-in mark-and-sweep garbage collection (`garbage-collect --delete-unreferenced`) to reclaim unreferenced image layers.
-
-
-
-- **[Zot Registry (Retention & GC)](https://github.com)**  
-
-  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in configurable tag retention policies and background blob garbage collection.
-
-
-
-- **[Sonatype Nexus Repository OSS](https://github.com)**  
-
-  Open-source universal repository manager supporting scheduled cleanup policies by last-downloaded date, published age, and regex patterns paired with Compact Blob Store tasks.
-
-
-
-- **[OpenShift / Kubernetes Image Pruner (`oc adm prune`)](https://github.com)**  
-
-  Open-source cluster administration tooling that correlates active Pods, Deployments, and ImageStreams to safely prune unreferenced container images from registries and nodes.
-
-
-
-- **[kube-fledged / Eraser (CNCF)](https://github.com)**  
-
-  CNCF open-source Kubernetes utility that automatically cleans up non-running, stale, or vulnerable container images from worker node disks to prevent `DiskPressure` evictions.
-
-
-
-- **[Crane (`go-containerregistry`)](https://github.com)**  
-
-  Google's fast, dependency-free open-source CLI and Go library for inspecting, mutating, and deleting stale OCI manifests and tags in automated CI/CD cleanup pipelines.
-
-
-
-- **[Skopeo](https://github.com)**  
-
-  Open-source command-line utility for inspecting remote container image metadata, creation timestamps, and deleting obsolete tags across registries without pulling layers locally.
-
-
-
-- **[Pulp Project (Retention & Orphan Cleanup)](https://github.com)**  
-
-  Scalable open-source artifact repository manager featuring version retention limits (`retain_repo_versions`) and automated orphan artifact/chunk cleanup tasks.
-
-
-
-- **[DVC Garbage Collection (`dvc gc`)](https://github.com)**  
-
-  Open-source dataset and ML model versioning CLI featuring workspace- and branch-aware garbage collection to purge unused cached data files from local and S3/GCS remotes.
-
-
-
-- **[MLflow Garbage Collection (`mlflow gc`)](https://github.com)**  
-
+- **[MLflow Garbage Collection (`mlflow gc`)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry CLI command that permanently deletes soft-deleted experiment runs, model versions, and orphaned artifact files from backend storage.
 
+- **[Harbor (Tag Retention & Garbage Collection)](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+  CNCF graduated open-source OCI registry featuring visual tag-retention rule builders (keep N most recent/pulled tags, regex filters), immutable tag protection, and online/offline blob garbage collection.
 
-
-- **[Ceph RADOS Gateway (RGW Lifecycle)](https://github.com)**  
-
+- **[Ceph RADOS Gateway (RGW Lifecycle)](https://github.com/ceph/ceph)** [![GitHub stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
   Petabyte-scale distributed open-source storage platform implementing S3-compatible bucket lifecycle policies for automated object expiration and multi-tier storage transitions.
 
+- **[DVC Garbage Collection (`dvc gc`)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+  Open-source dataset and ML model versioning CLI featuring workspace- and branch-aware garbage collection to purge unused cached data files from local and S3/GCS remotes.
 
+- **[Skopeo](https://github.com/containers/skopeo)** [![GitHub stars](https://img.shields.io/github/stars/containers/skopeo?style=social&color=white)](https://github.com/containers/skopeo/stargazers)  
+  Open-source command-line utility for inspecting remote container image metadata, creation timestamps, and deleting obsolete tags across registries without pulling layers locally.
 
-- **[Garage (S3 Lifecycle & Compaction)](https://github.com)**  
+- **[CNCF Distribution (`registry garbage-collect`)](https://github.com/distribution/distribution)** [![GitHub stars](https://img.shields.io/github/stars/distribution/distribution?style=social&color=white)](https://github.com/distribution/distribution/stargazers)  
+  Official open-source OCI Distribution reference registry featuring built-in mark-and-sweep garbage collection (`garbage-collect --delete-unreferenced`) to reclaim unreferenced image layers.
 
-  Lightweight, self-hosted, geo-distributed open-source S3 object store supporting bucket lifecycle expiration rules and automated background storage compaction.
+- **[Crane (`go-containerregistry`)](https://github.com/google/go-containerregistry)** [![GitHub stars](https://img.shields.io/github/stars/google/go-containerregistry?style=social&color=white)](https://github.com/google/go-containerregistry/stargazers)  
+  Google's fast, dependency-free open-source CLI and Go library for inspecting, mutating, and deleting stale OCI manifests and tags in automated CI/CD cleanup pipelines.
 
+- **[Zot Registry (Retention & GC)](https://github.com/project-zot/zot)** [![GitHub stars](https://img.shields.io/github/stars/project-zot/zot?style=social&color=white)](https://github.com/project-zot/zot/stargazers)  
+  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in configurable tag retention policies and background blob garbage collection.
 
+- **[Curator (Elasticsearch / OpenSearch ILM)](https://github.com/elastic/curator)** [![GitHub stars](https://img.shields.io/github/stars/elastic/curator?style=social&color=white)](https://github.com/elastic/curator/stargazers)  
+  Automated index and log-artifact rollover, warm/cold tiering, and retention deletion CLI for Elasticsearch and OpenSearch clusters.
 
-- **[Actions Artifact Cleaner / GitHub Actions Cleanup](https://github.com)**  
+- **[Sonatype Nexus Repository OSS](https://github.com/sonatype/nexus-public)** [![GitHub stars](https://img.shields.io/github/stars/sonatype/nexus-public?style=social&color=white)](https://github.com/sonatype/nexus-public/stargazers)  
+  Open-source universal repository manager supporting scheduled cleanup policies by last-downloaded date, published age, and regex patterns paired with Compact Blob Store tasks.
 
-  Popular open-source GitHub Action and API automation pattern for purging intermediate CI build artifacts immediately after workflow completion to stay within storage quotas.
+- **[Regclient (`regctl`)](https://github.com/regclient/regclient)** [![GitHub stars](https://img.shields.io/github/stars/regclient/regclient?style=social&color=white)](https://github.com/regclient/regclient/stargazers)  
+  Versatile open-source OCI registry CLI and Go library enabling declarative, policy-driven image cleanup, tag pruning, and manifest deletion across Docker Registry, Harbor, Zot, and GHCR.
 
+- **[Pulp Project (Retention & Orphan Cleanup)](https://github.com/pulp/pulpcore)** [![GitHub stars](https://img.shields.io/github/stars/pulp/pulpcore?style=social&color=white)](https://github.com/pulp/pulpcore/stargazers)  
+  Scalable open-source artifact repository manager featuring version retention limits (`retain_repo_versions`) and automated orphan artifact/chunk cleanup tasks.
 
+- **[Eraser (CNCF Kubernetes Image Pruner)](https://github.com/eraser-dev/eraser)** [![GitHub stars](https://img.shields.io/github/stars/eraser-dev/eraser?style=social&color=white)](https://github.com/eraser-dev/eraser/stargazers)  
+  CNCF open-source Kubernetes utility that automatically cleans up non-running, stale, or vulnerable container images from worker node disks to prevent `DiskPressure` evictions.
 
 ### Additional Strong Open-Source Options
 
-
-
-- **[rclone (`rclone delete --min-age`)](https://github.com)** for cross-cloud, age-filtered artifact pruning and archival synchronization across 70+ storage backends.
-
-- **[Curator (OpenSearch / Elasticsearch ILM)](https://github.com)** for automated index and log-artifact rollover, warm/cold tiering, and retention deletion.
-
-- **[GitLab Container Registry Garbage Collector](https://gitlab.com)** for online, zero-downtime OCI metadata database garbage collection in self-hosted GitLab deployments.
-
-- **[nexus-cli / nexus3-cli](https://github.com)** for scripted Python and CLI cleanup of outdated snapshot builds and matching artifact patterns in Nexus OSS.
-
-- **[Docker Registry Cleaner (`docker-registry-gc`)](https://github.com)** for lightweight cron-friendly scripts removing old tags while preserving currently deployed digests.
+- **[GitLab Container Registry Garbage Collector](https://gitlab.com/gitlab-org/container-registry)** for online, zero-downtime OCI metadata database garbage collection in self-hosted GitLab deployments.
+- **[OpenShift / Kubernetes Image Pruner (`oc adm prune`)](https://docs.openshift.com/container-platform/latest/applications/pruning-objects.html)** for correlating active Pods, Deployments, and ImageStreams to safely prune unreferenced container images.
 
 
 
