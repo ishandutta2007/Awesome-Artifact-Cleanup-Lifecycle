@@ -12,7 +12,7 @@
 
 
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Artifact Cleanup & Lifecycle**. These tools automate retention policies, purge stale or untagged container images and CI build artifacts, run registry garbage collection, enforce cold-storage archival tiering, and reclaim disk and cloud storage costs without breaking active production dependencies.
+This repository curates the leading **SaaS platforms** and **open-source projects** for **Artifact Cleanup, Retention & Lifecycle Management**. These tools automate **artifact retention policies**, purge stale or untagged **OCI container images** and CI/CD build artifacts, execute **registry garbage collection**, enforce **S3/object-storage ILM cold-tiering**, and drive **FinOps cloud storage cost optimization** without breaking active production dependencies.
 
 
 
