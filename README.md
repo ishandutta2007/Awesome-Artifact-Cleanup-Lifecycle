@@ -32,7 +32,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -44,11 +44,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global artifact management, cloud object lifecycle, and container registry market is estimated at **$12B–$18B+ annually** (spanning cloud storage ILM, binary repositories, and DevSecOps registry tooling) and is growing rapidly alongside AI/ML model weights and container proliferation. The sector is **moderately fragmented**, with hyperscalers (AWS, Microsoft Azure, Google Cloud) dominating raw object-storage lifecycle tiering while specialized binary/artifact platforms (JFrog, Sonatype, Cloudsmith) and S3-compatible challengers (Wasabi, Backblaze) compete on multi-cloud governance, FinOps cost predictability, and CI/CD integration.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ The global artifact management, cloud object lifecycle, and container registry m
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[rclone (`rclone delete --min-age`)](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
   Cross-cloud CLI and sync engine for age-filtered artifact pruning, retention cleanup, and archival synchronization across 70+ storage backends.
@@ -112,7 +112,7 @@ The global artifact management, cloud object lifecycle, and container registry m
 - **[Eraser (CNCF Kubernetes Image Pruner)](https://github.com/eraser-dev/eraser)** [![GitHub stars](https://img.shields.io/github/stars/eraser-dev/eraser?style=social&color=white)](https://github.com/eraser-dev/eraser/stargazers)  
   CNCF open-source Kubernetes utility that automatically cleans up non-running, stale, or vulnerable container images from worker node disks to prevent `DiskPressure` evictions.
 
-### Additional Strong Open-Source Options
+### 🌱 Additional Strong Open-Source Options
 
 - **[GitLab Container Registry Garbage Collector](https://gitlab.com/gitlab-org/container-registry)** for online, zero-downtime OCI metadata database garbage collection in self-hosted GitLab deployments.
 - **[OpenShift / Kubernetes Image Pruner (`oc adm prune`)](https://docs.openshift.com/container-platform/latest/applications/pruning-objects.html)** for correlating active Pods, Deployments, and ImageStreams to safely prune unreferenced container images.
@@ -123,7 +123,7 @@ The global artifact management, cloud object lifecycle, and container registry m
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -141,4 +141,4 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
