@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Artifact Cleanup & Lifecycle Banner" width="100%"/>
+</p>
+
 # Awesome-Artifact-Cleanup-Lifecycle
 
 ## Top Artifact Cleanup & Lifecycle Ecosystem

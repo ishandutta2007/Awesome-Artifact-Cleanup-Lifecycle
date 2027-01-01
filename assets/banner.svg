@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;135;110" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;920;960" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;180;210" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Lifecycle Flow Lines (Background) -->
+  <g opacity="0.35" stroke="url(#accentGrad)" stroke-width="2" fill="none">
+    <path d="M 80 265 Q 350 235 600 265 T 1120 265" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" values="0;-56" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Feature Pills -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">
+    <g>
+      <rect x="110" y="220" width="170" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="195" y="241" fill="#e0f2fe" text-anchor="middle">Retention Policies</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="320" y="220" width="180" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+      <text x="410" y="241" fill="#e0e7ff" text-anchor="middle">Registry Garbage GC</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="540" y="220" width="175" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+      <text x="627" y="241" fill="#d1fae5" text-anchor="middle">S3 / Object ILM Tiering</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="755" y="220" width="185" height="32" rx="16" fill="#1e293b" stroke="#f472b6" stroke-width="1.2"/>
+      <text x="847" y="241" fill="#fce7f3" text-anchor="middle">Container Image Pruning</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="4.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <text x="600" y="118" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Artifact Cleanup &amp; Lifecycle
+    </text>
+    <rect x="340" y="136" width="520" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="174" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Tools for Retention, GC &amp; FinOps Tiering
+    </text>
+  </g>
+</svg>
