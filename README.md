@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global artifact management, cloud object lifecycle, and container registry market is estimated at **$12B–$18B+ annually** (spanning cloud storage ILM, binary repositories, and DevSecOps registry tooling) and is growing rapidly alongside AI/ML model weights and container proliferation. The sector is **moderately fragmented**, with hyperscalers (AWS, Microsoft Azure, Google Cloud) dominating raw object-storage lifecycle tiering while specialized binary/artifact platforms (JFrog, Sonatype, Cloudsmith) and S3-compatible challengers (Wasabi, Backblaze) compete on multi-cloud governance, FinOps cost predictability, and CI/CD integration.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
